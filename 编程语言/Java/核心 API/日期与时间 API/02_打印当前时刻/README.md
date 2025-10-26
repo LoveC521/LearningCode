@@ -11,5 +11,6 @@ JDK 版本：java 25 2025-09-16 LTS
 # 编译
 javac -encoding UTF-8 -sourcepath src -d out src/*.java
 # 运行
+# 使用 java.util.Date 类打印当前时刻
 java -classpath out Main1
 ```

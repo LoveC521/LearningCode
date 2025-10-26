@@ -21,6 +21,8 @@ JDK 版本：java 25 2025-09-16 LTS
 # 编译
 javac -encoding UTF-8 -sourcepath src -d out src/*.java
 # 运行
-java -classpath out Main1
-java -classpath out Main2
+# 使用 System.currentTimeMillis() 计算代码的执行耗时
+java -classpath out Main1 
+# 使用 System.nanoTime() 计算代码的执行耗时
+java -classpath out Main2 
 ```
