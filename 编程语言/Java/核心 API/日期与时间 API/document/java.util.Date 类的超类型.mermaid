@@ -1,0 +1,26 @@
+---
+title: "java.util.Date 类的超类型"
+config:
+  layout: elk
+  elk:
+    mergeEdges: false
+    nodePlacementStrategy: BRANDES_KOEPF
+---
+classDiagram
+    class Serializable {
+
+    }
+    <<Interface>> Serializable
+    class Cloneable {
+
+    }
+    <<Interface>> Cloneable
+    class Comparable {
+
+    }
+    <<Interface>> Comparable
+    class Date
+
+    Serializable <|.. Date
+    Cloneable <|.. Date
+    Comparable <|.. Date
